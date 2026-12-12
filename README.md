@@ -6,7 +6,7 @@ An AI study tool that turns your PDF notes into answers, summaries, flashcards, 
 
 
 
-\*\*Live demo:\*\* \_add your Streamlit link here\_
+\*\*Live demo:\*\* \_https://github.com/Aparna-aah/study-assistant\_
 
 
 
